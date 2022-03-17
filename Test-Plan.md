@@ -1,4 +1,4 @@
-# List test plans
+## List test plans
 
 List all test plans available in the application.
 
@@ -23,7 +23,7 @@ Status: 200 OK
 ]
 ```
 
-# Upload a test plan
+## Upload a test plan
 
 Upload a test plan in the application using `multipart/form-data`. It a test plan with the same identifier already exist, the existing file is overridden with the new one.
 
@@ -38,10 +38,9 @@ Status: 201 OK
 Location: http://localhost:8080/webtester/rest/jmeter/test-plans/demo_test_plan
 ```
 
-# Download a test plan
+## Download a test plan
 
 Download a test plan from the server.
-
 
 ```
 GET /rest/jmeter/test-plans/{id}
