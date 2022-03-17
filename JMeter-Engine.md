@@ -1,4 +1,4 @@
-# Get status
+## Get status
 
 Get the current status of the JMeter Enging (if it is running or not).
 
@@ -16,7 +16,7 @@ Status: 200 OK
 }
 ```
 
-# Stop running test
+## Stop running test
 
 Stop the current running test execution if any.
 
