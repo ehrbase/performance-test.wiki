@@ -1,4 +1,4 @@
-# Download log file
+## Download log file
 
 Download the test execution log file.
 
@@ -14,7 +14,7 @@ Content-Disposition: form-data; name="attachment"; filename="log.jtl"
 Content-Type: text/plain
 ```
 
-# Generate report
+## Generate report
 
 Generate a dashboard report for the given test execution.
 
@@ -28,10 +28,9 @@ Response
 Status: 202 Accepted
 ```
 
-# Download report
+## Download report
 
 Download the test execution report if it exists.
-
 
 ```
 GET /rest/jmeter/test-executions/{id}/report
