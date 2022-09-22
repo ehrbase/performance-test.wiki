@@ -50,18 +50,15 @@ Shows the current phase, whether a job is running and whether it was successful
 GET /rest/loader/status
 ```
 
-BODY
-
+Response
+```
+Status: 200 OK
+```
 ```json
 {
     "done": true,
     "phase": "FINISHED",
     "success": true
 }
-```
-
-Response
-```
-Status: 200 OK
 ```
 
